@@ -22,7 +22,7 @@ application user journey and low-fidelity wireframes.
 - Booking Confirmation
 
 ## Design Files
-Figma Link: https://www.figma.com/design/CYTQ9xAmE7px4TBxjDZbhL/Datheon-Task-1-User-Journey-Mapping---low-fieldility-wireframes?node-id=63-2&t=0LQHFcaugFzgz8uV-1
+Figma Link:- https://www.figma.com/design/CYTQ9xAmE7px4TBxjDZbhL/Datheon-Task-1-User-Journey-Mapping---low-fieldility-wireframes?node-id=0-1&t=EjEG0QQ744ZKZh0J-1
 
 ## Export
 Datheon Task-1 User Journey Mapping & low fieldility wireframes
