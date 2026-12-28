@@ -6,6 +6,7 @@ application user journey and low-fidelity wireframes.
 
 ## Tools Used
 - Figma
+- Figjam
 
 ## Deliverables
 - User Journey Mapping
