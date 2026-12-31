@@ -27,9 +27,6 @@ This task focuses on creating a modular UI design system in Figma by developing 
 
 ### Tools Used
 - Figma
-- Auto Layout
-- Components and Variants
-- Figma Prototyping
 
 ### Key Learnings
 - Understanding modular design systems and reusable components.
@@ -45,6 +42,6 @@ This task focuses on creating a modular UI design system in Figma by developing 
 - Reusable UI Component Library
 
 ### Internship
-**Company:** Datheon Co.  
+**Company:-** Datheon Co.  
 **Domain:** UI/UX Design  
-**Task:** Task 2 – Modular Design System with Auto-Layout & Variants.
+**Task:-** Task No:- 2 (Modular Design System with Auto-Layout & Variants)
