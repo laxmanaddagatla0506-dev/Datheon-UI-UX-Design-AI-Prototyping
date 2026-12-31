@@ -44,4 +44,4 @@ This task focuses on creating a modular UI design system in Figma by developing 
 ### Internship
 **Company:-** Datheon Co.  
 **Domain:** UI/UX Design  
-**Task:-** Task No:- 2 (Modular Design System with Auto-Layout & Variants)
+**Task:-** Task No. 2 (Modular Design System with Auto-Layout & Variants)
